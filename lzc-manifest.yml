@@ -9,8 +9,8 @@ application:
       backend: http://cloudsaver:8008/
 services:
   cloudsaver:
-    # upstream: jiangrui1994/cloudsaver:0.10.1
-    image: registry.lazycat.cloud/czyt/jiangrui1994/cloudsaver:077defaff77b63c9
+    # upstream: jiangrui1994/cloudsaver:0.10.2
+    image: registry.lazycat.cloud/czyt/jiangrui1994/cloudsaver:b8b00d0af95eedab
     binds:
       - /lzcapp/var/data:/app/data
       - /lzcapp/var/config:/app/config
